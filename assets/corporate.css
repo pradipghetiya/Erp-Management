@@ -1,0 +1,82 @@
+/* Corporate theme: consistent with login styling */
+
+html, body {
+  background-color: #f5f7fb;
+}
+
+.navbar {
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(16,24,40,0.06);
+  border-bottom: 1px solid #eef0f5;
+}
+
+.sidebar {
+  background: linear-gradient(135deg, #5b86e5 0%, #36d1dc 100%);
+  color: #ffffff;
+}
+
+.sidebar .nav-link {
+  color: rgba(255,255,255,0.9);
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  color: #ffffff;
+  background-color: rgba(255,255,255,0.12);
+}
+
+.card {
+  border: 1px solid #eef0f5 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 10px 30px rgba(16,24,40,0.06) !important;
+}
+
+.card-header {
+  border-bottom: 1px solid #eef0f5 !important;
+}
+
+.btn-primary {
+  background-color: #5b86e5 !important;
+  border-color: #5b86e5 !important;
+}
+
+.btn-primary:hover { background-color: #4f7ae0 !important; }
+
+.btn-info { background-color: #36d1dc !important; border-color: #36d1dc !important; }
+
+.table thead th { color: #475569; border-bottom-color: #eef0f5; }
+.table tbody td { color: #111827; border-top-color: #f1f3f8; }
+
+.badge.bg-secondary { background-color: #e5e7eb !important; color: #111827 !important; }
+
+.area-header,
+.section-header {
+  background: linear-gradient(135deg, #5b86e5 0%, #36d1dc 100%) !important;
+  color: #ffffff !important;
+}
+
+.form-control {
+  border-radius: 10px;
+  border: 1.5px solid #e5e7eb;
+  padding: 10px 12px;
+}
+
+.form-control:focus {
+  border-color: #5b86e5;
+  box-shadow: 0 0 0 0.2rem rgba(91,134,229,0.15);
+}
+
+.input-group-text {
+  background: #f8fafc;
+  border: 1.5px solid #e5e7eb;
+  border-right: 0;
+}
+
+.totals-row { background: #f0f6ff !important; }
+
+.brand-gradient { background: linear-gradient(135deg, #5b86e5 0%, #36d1dc 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* Utilities */
+.shadow-soft { box-shadow: 0 10px 30px rgba(16,24,40,0.06); }
+
+
